@@ -1,7 +1,6 @@
 #ifndef IMAGE_HPP
 #define IMAGE_HPP
 
-#include <cmath>
 #include <cstdio>
 #include <cstdint>
 #include <cstdlib>
